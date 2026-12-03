@@ -5,12 +5,47 @@
 
 header {
     h1 {
-        background-color: aqua;
+        background-color: grey;
         color: white;
         text-align: center;
+        height: 100px;
+        padding-top: 50px;
     }
-    ul li {
-    
+    nav {
+        height: 70px;
+        padding-top: 20px;
+        background-color: beige;
+    }
+    ul {
+        justify-content: center;
 
+        li {
+            padding: 15px;
+            list-style-type: none;
+             }   
+        }
+}
+
+main {
+    background-color: lightgrey;
+    section {
+        justify-content: space-around;
+        padding: 40px;
+    }
+}
+
+footer {
+    background-color: lightblue;
+}
+
+.flexbox {
+    display: flex;
+}
+
+footer {
+    padding: 50px;
+    text-align: center;
+    ul li {
+        list-style-type: none;
     }
 }
