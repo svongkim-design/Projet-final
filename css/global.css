@@ -8,10 +8,11 @@
 
 :root {
     --backgroundColor01: grey;
-    --textColor01: white;
     --backgroundColor02: beige;
     --backgroundColor03: lightgrey;
     --backgroundColor04: lightblue;
+    --textColor01: white;
+    --textColor02: magenta;
 }
 
 body {
@@ -39,6 +40,15 @@ header {
             list-style-type: none;
              }   
         }
+    a {
+        text-decoration: none;
+        color: var(--textColor02);
+        transition: background-color 0.3s ease ;
+        padding: 0.2rem 0.3rem;
+        &:hover {
+            background-color: var(--backgroundColor04);
+        }
+    }
 }
 
 main {
