@@ -3,10 +3,18 @@
     padding: 0;
 }
 
+:root {
+    --backgroundColor01: grey;
+    --textColor01: white;
+    --backgroundColor02: beige;
+    --backgroundColor03: lightgrey;
+    --backgroundColor04: lightblue;
+}
+
 header {
     h1 {
-        background-color: grey;
-        color: white;
+        background-color: var(--backgroundColor01);
+        color: var(--textColor01);
         text-align: center;
         height: 100px;
         padding-top: 50px;
@@ -14,7 +22,7 @@ header {
     nav {
         height: 70px;
         padding-top: 20px;
-        background-color: beige;
+        background-color: var(--backgroundColor02);
     }
     ul {
         justify-content: center;
@@ -27,7 +35,7 @@ header {
 }
 
 main {
-    background-color: lightgrey;
+    background-color: var(--backgroundColor03);
     section {
         justify-content: space-around;
         padding: 40px;
@@ -35,7 +43,7 @@ main {
 }
 
 footer {
-    background-color: lightblue;
+    background-color: var(--backgroundColor04);
 }
 
 .flexbox {
