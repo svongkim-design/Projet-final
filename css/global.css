@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
 }
+
 
 :root {
     --backgroundColor01: grey;
@@ -11,24 +14,28 @@
     --backgroundColor04: lightblue;
 }
 
+body {
+    font-family: Roboto, sans-serif;
+}
+
 header {
     h1 {
         background-color: var(--backgroundColor01);
         color: var(--textColor01);
         text-align: center;
-        height: 100px;
-        padding-top: 50px;
+        height: 7rem;
+        padding-top: 3rem;
     }
     nav {
-        height: 70px;
-        padding-top: 20px;
+        height: 4.5rem;
+        padding-top: 1.25rem;
         background-color: var(--backgroundColor02);
     }
     ul {
         justify-content: center;
 
         li {
-            padding: 15px;
+            padding: 1rem;
             list-style-type: none;
              }   
         }
@@ -38,7 +45,7 @@ main {
     background-color: var(--backgroundColor03);
     section {
         justify-content: space-around;
-        padding: 40px;
+        padding: 2.5rem;
     }
 }
 
@@ -51,7 +58,7 @@ footer {
 }
 
 footer {
-    padding: 50px;
+    padding: 3rem;
     text-align: center;
     ul li {
         list-style-type: none;
