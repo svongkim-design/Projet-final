@@ -75,6 +75,31 @@ main {
     }
 }
 
+.histoire {
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+aside {
+    color: var(--textColor01);
+    flex-basis: 25%;
+    flex-shrink: 0;
+    background-color: var(--backgroundColor01);
+    padding: 2rem;
+    ol {
+        a {
+            color: var(--textColor01);
+            text-decoration: none;
+        }
+        padding-left: 1.5rem;
+        li {
+            padding: 0.5rem;
+        }
+    }
+}
+
 .hero {
     background-image: url(../img/577341605_122093293887121278_1540563849031275767_n.jpg);
     background-size: cover;
