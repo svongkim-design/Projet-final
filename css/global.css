@@ -64,6 +64,37 @@ main {
     display: flex;
 }
 
+.grid {
+    display: grid;
+}
+
+.page-grid {
+    nav ul {
+        grid-template-columns: repeat(5, 1fr);
+        align-items: center;
+        text-align: center;
+    }
+    main {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        padding: 2rem;
+    }
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        justify-items: center;
+    }
+    header {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto ;
+    }
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
 .presentation {
     gap: 2rem;
     padding: 2rem;
