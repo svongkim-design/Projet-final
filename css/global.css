@@ -8,13 +8,13 @@
 
 
 :root {
-    --backgroundColor01: grey;
-    --backgroundColor02: beige;
-    --backgroundColor03: lightgrey;
-    --backgroundColor04: lightblue;
+    --backgroundColor01: rgb(19, 27, 43);
+    --backgroundColor02: rgb(207, 234, 224);
+    --backgroundColor03: rgb(91, 145, 163);
+    --backgroundColor04: rgb(47, 74, 99);
     --textColor01: white;
-    --textColor02: magenta;
-    --textColor03: black;
+    --textColor02: rgb(19, 27, 43);
+    --textColor03: rgb(207, 234, 224);
 }
 
 body {
@@ -77,6 +77,9 @@ main {
         width: 18rem;
         height: 12rem;
         object-fit: cover;
+        &:hover {
+            animation: animation02 2s ease-in-out forwards;
+        }
     }
 }
 
@@ -246,6 +249,7 @@ aside {
     top: 2vw;
     left: 2vw;
     max-width: calc(100% - 4vw);
+    animation: animation01 1s ease-in;
 }
 
 footer {
@@ -254,13 +258,14 @@ footer {
     align-items: center;
     text-align: center;
     padding: 3rem;
+    color: var(--textColor03);
     ul li {
         list-style-type: none;
     }
     a {
         text-decoration: none;
         color: var(--textColor03);
-                transition: background-color 0.3s ease ;
+        transition: background-color 0.3s ease ;
         padding: 0.2rem 0.3rem;
         &:hover {
             background-color: var(--backgroundColor03);
@@ -375,5 +380,23 @@ footer {
     }
     .banniere h2 {
         display: none;
+    }
+}
+
+@keyframes animation01 {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes animation02 {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.05);
     }
 }
