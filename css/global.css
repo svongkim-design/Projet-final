@@ -373,4 +373,7 @@ footer {
     .page-grid footer {
         grid-template-columns: 1fr;
     }
+    .banniere h2 {
+        display: none;
+    }
 }
