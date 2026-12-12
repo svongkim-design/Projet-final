@@ -69,6 +69,17 @@ main {
     display: grid;
 }
 
+.galerie {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    img {
+        width: 18rem;
+        height: 12rem;
+        object-fit: cover;
+    }
+}
+
 .page-grid {
     nav ul {
         grid-template-columns: repeat(5, 1fr);
