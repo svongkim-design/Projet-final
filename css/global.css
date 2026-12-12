@@ -80,6 +80,29 @@ main {
     }
 }
 
+.galerie-clubs {
+    flex-wrap: wrap;
+    gap: 0;
+    img {
+        flex-grow: 1;
+        flex-basis: 18rem;
+        height: 12rem;
+        object-fit: cover;
+        min-width: 0;
+    }
+}
+
+.clubs {
+    gap: 2rem;
+    padding: 2rem;
+    section {
+        flex-grow: 1;
+        flex-basis: 0;
+        background-color: var(--backgroundColor02);
+        border-radius: 0.5rem;
+    }
+}
+
 .page-grid {
     nav ul {
         grid-template-columns: repeat(5, 1fr);
@@ -118,6 +141,17 @@ main {
             height: 20rem;
             object-fit: cover;
             display: block;
+    }
+}
+
+.experiences {
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    padding: 2rem;
+    article {
+        background-color: var(--backgroundColor02);
+        padding: 2rem;
+        border-radius: 0.5rem;
     }
 }
 
