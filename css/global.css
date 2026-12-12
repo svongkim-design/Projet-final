@@ -144,6 +144,10 @@ main {
     }
 }
 
+mark {
+    background-color: var(--backgroundColor04);
+}
+
 .experiences {
     grid-template-columns: repeat(2,1fr);
     gap: 2rem;
@@ -222,12 +226,20 @@ aside {
     justify-content:flex-start;
     align-items: center;
     text-align: center;
+    position: relative;
     h2, p {
         padding: .4rem .4rem;
         background-color: var(--backgroundColor01);
         color: var(--textColor01);
         border-radius: 0.3rem;
     }
+}
+
+.hero-texte {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    max-width: calc(100% - 4rem);
 }
 
 footer {
